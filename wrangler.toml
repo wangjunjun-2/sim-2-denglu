@@ -1,0 +1,8 @@
+name = "sim-card-system"
+compatibility_date = "2026-05-22"
+pages_build_output_dir = "."
+
+# Bind this in Cloudflare Pages dashboard:
+# Settings -> Bindings -> KV namespace
+# Variable name: APP_STATE
+# KV namespace: sim-card-system-state
